@@ -1,6 +1,6 @@
 
 <img width="2752" height="1536" alt="공부하는 도영 png" src="https://github.com/user-attachments/assets/97d5d63b-7e2a-499f-8cf0-64796708f671" />
-## 🎨 12주차 과제: AI 도구로 멀티미디어 제작하기
+
 
 ### 📌 작품 제목: 밤을 지키는 방패 (Night Shift Security)
 
